@@ -5,14 +5,14 @@ if [ -z "$1" ]; then
   exit 1
 fi
 
-YEAR="year2025"
+YEAR="year2026"
 NEW_DAY="day$1"
 NEW_FILE="Day$1"
 OLD_DAY="day00"
 OLD_FILE="Day00"
 SRC_DIR="src/$YEAR"
 
-# Ensure year2025 directory exists
+# Ensure year2026 directory exists
 mkdir -p "$SRC_DIR"
 
 # Copy the directory
